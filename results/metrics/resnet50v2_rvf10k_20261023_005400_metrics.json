@@ -1,0 +1,49 @@
+﻿{
+    "model":  "ResNet50V2",
+    "dataset_manifest":  "dataset_manifest_rvf10k.csv",
+    "checkpoint":  "models/resnet50v2.keras",
+    "class_mapping":  {
+                          "fake":  0,
+                          "real":  1
+                      },
+    "test_accuracy":  0.895,
+    "classification_report":  {
+                                  "fake":  {
+                                               "precision":  0.8910891089108911,
+                                               "recall":  0.9,
+                                               "f1-score":  0.8955223880597015,
+                                               "support":  500.0
+                                           },
+                                  "real":  {
+                                               "precision":  0.898989898989899,
+                                               "recall":  0.89,
+                                               "f1-score":  0.8944723618090452,
+                                               "support":  500.0
+                                           },
+                                  "accuracy":  0.895,
+                                  "macro avg":  {
+                                                    "precision":  0.8950395039503951,
+                                                    "recall":  0.895,
+                                                    "f1-score":  0.8949973749343734,
+                                                    "support":  1000.0
+                                                },
+                                  "weighted avg":  {
+                                                       "precision":  0.8950395039503951,
+                                                       "recall":  0.895,
+                                                       "f1-score":  0.8949973749343733,
+                                                       "support":  1000.0
+                                                   }
+                              },
+    "confusion_matrix_rows_true_cols_pred_fake_real":  [
+                                                           [
+                                                               450,
+                                                               50
+                                                           ],
+                                                           [
+                                                               55,
+                                                               445
+                                                           ]
+                                                       ],
+    "test_samples":  1000,
+    "timestamp":  "20261023_005400"
+}

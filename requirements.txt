@@ -1,0 +1,10 @@
+tensorflow-cpu==2.10.0
+keras==2.10.0
+numpy==1.23.5
+protobuf==3.19.6
+streamlit==1.29.0
+streamlit-webrtc==0.47.1
+opencv-python==4.10.0.84
+pandas==2.3.3
+Pillow==10.4.0
+huggingface_hub

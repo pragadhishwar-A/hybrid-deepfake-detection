@@ -1,0 +1,22 @@
+﻿{
+    "model":  "cmnv2",
+    "architecture":  "MobileNetV2 backbone with CMNV2-style classification head",
+    "dataset":  "RVF10K",
+    "test_accuracy":  0.869,
+    "class_mapping":  {
+                          "fake":  0,
+                          "real":  1
+                      },
+    "confusion_matrix_fake_real":  [
+                                       [
+                                           432,
+                                           68
+                                       ],
+                                       [
+                                           63,
+                                           437
+                                       ]
+                                   ],
+    "checkpoint":  "models/cmnv2.keras",
+    "manifest":  "dataset_manifest_rvf10k.csv"
+}

@@ -1,0 +1,49 @@
+# Datasets
+data/
+dataset/
+datasets/
+dataset_*/
+*.zip
+
+# Trained models
+*.keras
+*.h5
+*.pth
+*.onnx
+*.bak
+
+# Python environments
+.venv*/
+venv/
+__pycache__/
+*.pyc
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Local dataset manifest
+dataset_manifest*.csv
+
+# Generated training outputs
+multi_model_results_rvf10k/
+
+# Training checkpoints
+checkpoints/
+# Additional security
+*.pem
+*.key
+credentials.json
+.huggingface/
+.cache/
+
+# Development files
+.ipynb_checkpoints/
+.pytest_cache/
+*.tmp

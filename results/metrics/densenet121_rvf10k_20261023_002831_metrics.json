@@ -1,0 +1,49 @@
+﻿{
+    "model":  "DenseNet121",
+    "dataset_manifest":  "dataset_manifest_rvf10k.csv",
+    "checkpoint":  "models/densenet121.keras",
+    "class_mapping":  {
+                          "fake":  0,
+                          "real":  1
+                      },
+    "test_accuracy":  0.925,
+    "classification_report":  {
+                                  "fake":  {
+                                               "precision":  0.9275653923541247,
+                                               "recall":  0.922,
+                                               "f1-score":  0.9247743229689067,
+                                               "support":  500.0
+                                           },
+                                  "real":  {
+                                               "precision":  0.9224652087475149,
+                                               "recall":  0.928,
+                                               "f1-score":  0.9252243270189432,
+                                               "support":  500.0
+                                           },
+                                  "accuracy":  0.925,
+                                  "macro avg":  {
+                                                    "precision":  0.9250153005508198,
+                                                    "recall":  0.925,
+                                                    "f1-score":  0.924999324993925,
+                                                    "support":  1000.0
+                                                },
+                                  "weighted avg":  {
+                                                       "precision":  0.9250153005508198,
+                                                       "recall":  0.925,
+                                                       "f1-score":  0.924999324993925,
+                                                       "support":  1000.0
+                                                   }
+                              },
+    "confusion_matrix_rows_true_cols_pred_fake_real":  [
+                                                           [
+                                                               461,
+                                                               39
+                                                           ],
+                                                           [
+                                                               36,
+                                                               464
+                                                           ]
+                                                       ],
+    "test_samples":  1000,
+    "timestamp":  "20261023_002831"
+}

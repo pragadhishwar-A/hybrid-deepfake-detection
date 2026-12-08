@@ -1,0 +1,49 @@
+﻿{
+    "model":  "InceptionV3",
+    "dataset_manifest":  "dataset_manifest_rvf10k.csv",
+    "checkpoint":  "models/inceptionv3.keras",
+    "class_mapping":  {
+                          "fake":  0,
+                          "real":  1
+                      },
+    "test_accuracy":  0.879,
+    "classification_report":  {
+                                  "fake":  {
+                                               "precision":  0.8609523809523809,
+                                               "recall":  0.904,
+                                               "f1-score":  0.8819512195121951,
+                                               "support":  500.0
+                                           },
+                                  "real":  {
+                                               "precision":  0.8989473684210526,
+                                               "recall":  0.854,
+                                               "f1-score":  0.8758974358974358,
+                                               "support":  500.0
+                                           },
+                                  "accuracy":  0.879,
+                                  "macro avg":  {
+                                                    "precision":  0.8799498746867167,
+                                                    "recall":  0.879,
+                                                    "f1-score":  0.8789243277048155,
+                                                    "support":  1000.0
+                                                },
+                                  "weighted avg":  {
+                                                       "precision":  0.8799498746867168,
+                                                       "recall":  0.879,
+                                                       "f1-score":  0.8789243277048154,
+                                                       "support":  1000.0
+                                                   }
+                              },
+    "confusion_matrix_rows_true_cols_pred_fake_real":  [
+                                                           [
+                                                               452,
+                                                               48
+                                                           ],
+                                                           [
+                                                               73,
+                                                               427
+                                                           ]
+                                                       ],
+    "test_samples":  1000,
+    "timestamp":  "20261023_011451"
+}

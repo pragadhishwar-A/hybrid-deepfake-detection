@@ -1,0 +1,49 @@
+﻿{
+    "model":  "Xception",
+    "dataset_manifest":  "dataset_manifest_rvf10k.csv",
+    "checkpoint":  "models/xception.keras",
+    "class_mapping":  {
+                          "fake":  0,
+                          "real":  1
+                      },
+    "test_accuracy":  0.93,
+    "classification_report":  {
+                                  "fake":  {
+                                               "precision":  0.9118773946360154,
+                                               "recall":  0.952,
+                                               "f1-score":  0.9315068493150684,
+                                               "support":  500.0
+                                           },
+                                  "real":  {
+                                               "precision":  0.9497907949790795,
+                                               "recall":  0.908,
+                                               "f1-score":  0.9284253578732107,
+                                               "support":  500.0
+                                           },
+                                  "accuracy":  0.93,
+                                  "macro avg":  {
+                                                    "precision":  0.9308340948075474,
+                                                    "recall":  0.9299999999999999,
+                                                    "f1-score":  0.9299661035941396,
+                                                    "support":  1000.0
+                                                },
+                                  "weighted avg":  {
+                                                       "precision":  0.9308340948075474,
+                                                       "recall":  0.93,
+                                                       "f1-score":  0.9299661035941396,
+                                                       "support":  1000.0
+                                                   }
+                              },
+    "confusion_matrix_rows_true_cols_pred_fake_real":  [
+                                                           [
+                                                               476,
+                                                               24
+                                                           ],
+                                                           [
+                                                               46,
+                                                               454
+                                                           ]
+                                                       ],
+    "test_samples":  1000,
+    "timestamp":  "20261023_014435"
+}
